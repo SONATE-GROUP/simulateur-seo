@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: 'Sonate - SEO',
   description: 'Simulateur de potentiel SEO : projetez votre ROI organique',
   icons: { icon: '/icon.png' },
+  // Outil privé : jamais indexé (doublé par X-Robots-Tag dans vercel.json).
+  robots: { index: false, follow: false, nocache: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
